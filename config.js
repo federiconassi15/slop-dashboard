@@ -1,0 +1,1 @@
+window.SLOP_CONFIG={url:"",publishableKey:""}; // public config only
